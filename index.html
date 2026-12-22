@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#214e39">
+<meta name="description" content="Выездной театр кукол «Волшебный сундучок» — 16 авторских и интерактивных спектаклей для детских садов и школ Уфы и Республики Башкортостан. Работаем официально по договору.">
+<title>Волшебный сундучок — выездной театр кукол в Уфе и Республике Башкортостан</title>
+<link rel="icon" href="./logo.png">
+<style>
+:root{--ink:#193f31;--green:#214e39;--leaf:#376547;--cream:#fffaf0;--paper:#fffdf7;--gold:#eab64d;--gold2:#f8e0a2;--red:#a7382d;--muted:#59675b;--line:#ded9bf;--shadow:0 12px 32px rgba(32,59,39,.1);--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:106px}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 var(--sans)}
+body:has(dialog[open]){overflow:hidden}
+img{display:block;max-width:100%}
+button,a{-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+button{color:inherit;font:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ca7a12;outline-offset:4px}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:var(--serif);font-weight:700;line-height:1.08;letter-spacing:-.03em}
+h2{font-size:clamp(2rem,4vw,3rem)}
+h3{font-size:1.1rem;line-height:1.35}
+p{line-height:1.65}
+.wrap{width:min(1200px,calc(100% - 64px));margin-inline:auto}
+.skip{position:absolute;top:-100px;left:8px;z-index:100;background:white;padding:10px 20px}
+.skip:focus{top:8px}
+.site-header{position:sticky;top:0;z-index:30;background:rgba(255,253,247,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.header-inner{min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand img{width:63px;height:63px;object-fit:contain;border-radius:50%}
+.brand-text{line-height:1.2}
+.brand-text strong{font-family:var(--serif);font-size:1.25rem;display:block;white-space:nowrap;letter-spacing:-.03em}
+.brand-text small{display:block;font-size:.73rem;margin-top:5px;color:var(--muted)}
+nav{display:flex;align-items:center;gap:22px;font-size:.88rem;font-weight:650;white-space:nowrap}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:12px 19px;border:1px solid transparent;border-radius:10px;font-weight:750;font-size:.94rem;line-height:1.25;text-align:center;transition:background .15s,transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:none}
+.btn-primary{background:var(--gold);color:#273b23;border-color:#da9d2a}
+.btn-primary:hover{background:#f6cb70}
+.btn-dark{background:var(--green);color:white;border-color:var(--green)}
+.btn-dark:hover{background:#326a4b}
+.btn-light{background:transparent;color:var(--green);border-color:#b4c3a9}
+.btn-light:hover{background:#edf1df}
+.btn-cream{background:#fffaf0;color:var(--green);border-color:#f8dc99}
+.btn-cream:hover{background:#fdf0c9}
+.menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:8px;padding:9px 13px;font-weight:700}
+.hero{padding:42px 0 34px;background:radial-gradient(ellipse at 70% 8%,#fcf0cf 0,transparent 58%),var(--paper)}
+.hero-panel{background:var(--green);color:var(--cream);border-radius:24px;min-height:460px;overflow:hidden;position:relative;display:grid;grid-template-columns:1.22fr .78fr;align-items:center;box-shadow:var(--shadow);border:1px solid #386345}
+.hero-copy{padding:50px 16px 51px 50px;position:relative;z-index:2}
+.hero-location{color:var(--gold2);font-size:.84rem;font-weight:700;letter-spacing:.04em;margin-bottom:17px}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.7rem);max-width:680px}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero-copy>p{font-size:1.06rem;margin:20px 0 26px;max-width:610px;color:#f8f2df}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:12px}
+.hero-buttons .btn{min-height:50px}
+.hero-art{position:relative;min-height:400px;display:flex;align-items:center;justify-content:center;padding:35px 36px 35px 10px;overflow:hidden}
+.hero-art:before,.hero-art:after{content:"";position:absolute;width:380px;height:380px;border:1px solid rgba(249,218,141,.30);border-radius:50%}
+.hero-art:after{width:430px;height:430px;border-color:rgba(249,218,141,.15)}
+.hero-art img{position:relative;z-index:2;width:min(100%,360px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:contain;filter:drop-shadow(0 14px 28px #142b2080);border:5px solid #e8b54c;background:#e8b54c}
+.star{position:absolute;z-index:1;color:#f7d888;font-family:var(--serif);font-size:2rem;line-height:1}
+.star.s1{top:12%;left:10%}.star.s2{right:10%;top:13%;font-size:1.3rem}.star.s3{bottom:14%;left:14%;font-size:1.2rem}.star.s4{bottom:9%;right:12%}
+.summary{display:grid;grid-template-columns:repeat(3,1fr);margin:18px auto 0;border:1px solid var(--line);border-radius:15px;background:#fff9e9;overflow:hidden}
+.summary>div{padding:19px 24px;display:flex;gap:12px;align-items:center}
+.summary>div+div{border-left:1px solid var(--line)}
+.summary strong{font-family:var(--serif);font-size:1.9rem;color:var(--green);white-space:nowrap;line-height:1}
+.summary span{max-width:205px;font-size:.9rem;font-weight:600;line-height:1.4;color:#53614b}
+.section{padding:70px 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:28px}
+.section-head p{max-width:480px;color:var(--muted)}
+.ornament{display:block;width:52px;height:4px;border-radius:4px;background:var(--gold);margin:0 0 15px}
+.about{display:grid;grid-template-columns:1.3fr .7fr;align-items:start;gap:22px;margin-bottom:32px}
+.about-copy{font-size:1.05rem;color:#405849;line-height:1.65}
+.about-copy strong{color:var(--green)}
+.author{padding:18px 22px;background:#f8edcf;border-left:4px solid var(--gold);border-radius:0 12px 12px 0;font-size:.95rem;line-height:1.5}
+.author strong{display:block;margin-bottom:5px}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.feature{padding:25px 20px;border:1px solid var(--line);border-radius:15px;background:#fffdf7;box-shadow:0 4px 15px #244b3310}
+.feature-icon{display:inline-flex;align-items:center;justify-content:center;width:43px;height:43px;border-radius:12px;background:#f3e5b7;margin-bottom:15px;color:#2d5a41;font-size:1.3rem;font-weight:700}
+.feature h3{margin-bottom:10px;color:var(--green)}
+.feature p{font-size:.94rem;color:var(--muted)}
+.times{display:flex;flex-wrap:wrap;gap:6px;margin-top:13px;font-size:.84rem;font-weight:750}
+.times span{padding:5px 8px;background:#edf0df;border-radius:7px;line-height:1.3}
+.docs{margin-top:19px;background:#edf2df;border:1px solid #d5dfc2;border-radius:15px;padding:25px 27px;display:grid;grid-template-columns:1fr 2.4fr;gap:24px;align-items:center}
+.docs h3{font-size:1.25rem}
+.docs p{font-size:.94rem;color:#3b5542}
+.team{background:linear-gradient(180deg,#f6f1df,#fbf7eb)}
+.artist-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.artist-card{border:1px solid #ded5b9;background:var(--paper);border-radius:17px;overflow:hidden;box-shadow:0 7px 21px rgba(44,59,40,.07)}
+.artist-photo{background:#eee8d7;aspect-ratio:1.16;display:grid;place-items:center;overflow:hidden}
+.artist-photo img{width:100%;height:100%;object-fit:contain;min-height:0}
+.artist-info{padding:17px 18px 20px}
+.artist-info h3{font-family:var(--serif);font-size:1.3rem;line-height:1.2;margin-bottom:6px}
+.artist-info p{font-size:.88rem;color:#5a6254;line-height:1.45}
+.repertoire{background:var(--paper)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filter{border:1px solid #bcc8b0;background:#fffdf7;border-radius:999px;padding:10px 17px;font-size:.88rem;font-weight:700;line-height:1.2;min-height:43px}
+.filter[aria-pressed=true]{border-color:var(--green);background:var(--green);color:white}
+.filter:hover:not([aria-pressed=true]){background:#edf2df}
+.filter-status{color:var(--muted);font-size:.88rem;margin-bottom:16px}
+.show-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:21px}
+.show-card{display:flex;flex-direction:column;min-width:0;background:#fffef9;border:1px solid #e1dbc5;border-radius:15px;overflow:hidden;box-shadow:0 6px 20px #2b4a2c0d}
+.show-card[hidden]{display:none}
+.poster-open{display:block;width:100%;border:0;background:#f3efdf;padding:0;aspect-ratio:2/3;overflow:hidden}
+.poster-open img{height:100%;width:100%;object-fit:contain;transition:scale .18s}
+.poster-open:hover img{scale:1.025}
+.show-info{display:flex;flex-direction:column;flex:1;padding:16px 15px 15px;gap:13px}
+.show-info h3{font-family:var(--serif);font-size:1.18rem;line-height:1.22;margin-bottom:auto}
+.show-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.show-actions .btn{font-size:.81rem;padding:10px 6px;min-height:42px}
+.show-description{display:none}
+.steps-section{background:#f5efdd}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:step}
+.step{position:relative;border:1px solid #e0d9bd;border-radius:16px;background:#fffaf0;padding:24px 23px 26px;counter-increment:step}
+.step::before{content:counter(step);display:grid;place-items:center;width:43px;height:43px;background:#ead28a;border-radius:50%;color:var(--green);font:700 1.4rem var(--serif);margin-bottom:16px}
+.step h3{font-family:var(--serif);font-size:1.35rem;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.96rem}
+.contacts{background:var(--green);color:var(--cream);padding:56px 0}
+.contacts .ornament{background:#e8b54c}
+.contacts .section-head p{color:#e9e9d6}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.contact-block{background:#2c5a40;border:1px solid #58805c;border-radius:14px;padding:24px}
+.contact-label{color:#f3da9c;font-size:.82rem;font-weight:700;line-height:1.35;margin-bottom:8px}
+.contact-block h3{font-size:1.25rem;line-height:1.25;margin-bottom:5px}
+.contact-block p{color:#f3efd9;margin:6px 0 15px;overflow-wrap:anywhere}
+.contact-link{display:inline-block;font-size:1.3rem;font-weight:750;color:#fff4cb;overflow-wrap:anywhere}
+.contact-link:hover{text-decoration:underline;text-underline-offset:4px}
+.contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.contact-block .btn{max-width:100%;margin-top:3px}
+footer{padding:19px 0;background:#183c2b;color:#e4e8d8;font-size:.78rem}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{text-decoration:underline;text-underline-offset:4px}
+dialog{border:1px solid #d6d3bd;background:var(--paper);color:var(--ink);border-radius:18px;width:min(880px,calc(100% - 24px));max-height:calc(100% - 24px);padding:0;box-shadow:0 20px 80px #122a1b50;overflow:auto}
+dialog::backdrop{background:#13291bb5;backdrop-filter:blur(5px)}
+.modal-layout{display:grid;grid-template-columns:minmax(210px,.9fr) 1.18fr;align-items:start;gap:26px;padding:27px}
+.modal-poster{width:100%;height:auto;object-fit:contain;border-radius:10px;background:#f3eddc}
+.modal-copy{padding:12px 8px 8px 0}
+.modal-copy h2{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.15;padding-right:24px;margin:0 0 18px}
+.modal-copy p{font-size:1rem;margin:0 0 22px}
+.modal-close{position:sticky;top:8px;float:right;z-index:3;display:grid;place-items:center;margin:8px 8px -50px 0;border:1px solid #d5dbc6;background:#fff;box-shadow:0 3px 12px #20362020;border-radius:50%;font-size:1.5rem;width:42px;height:42px;line-height:1}
+@media(max-width:1110px){nav{gap:13px;font-size:.8rem}.header-inner{gap:12px}.brand-text strong{font-size:1.1rem}.header-inner>.btn{font-size:.82rem;padding:11px 12px}.brand img{width:57px;height:57px}.hero-copy{padding-left:40px}.show-actions{grid-template-columns:1fr}.show-info h3{min-height:2.5em}}
+@media(max-width:850px){.wrap{width:min(100% - 36px,1200px)}.header-inner{min-height:73px;gap:12px;flex-wrap:wrap;position:relative}.brand{margin-right:auto}.menu-toggle{display:inline-flex}.header-inner>.btn{display:none}nav{display:none;width:100%;padding:0 0 15px;flex-wrap:wrap;font-size:.94rem;gap:8px 18px}nav.open{display:flex}.hero-panel{min-height:0;grid-template-columns:1fr .65fr}.hero-copy{padding:36px 0 38px 27px}.hero-art{padding:20px;min-height:290px}.hero-art:before{width:250px;height:250px}.hero-art:after{width:290px;height:290px}.hero h1{font-size:clamp(2.4rem,5.5vw,3.8rem)}.hero-copy>p{font-size:1rem}.summary>div{padding:15px;display:block}.summary strong{display:block;margin-bottom:8px;font-size:1.8rem}.summary span{font-size:.84rem}.section{padding:52px 0}.features{grid-template-columns:repeat(2,1fr)}.artist-grid{gap:14px}.artist-info{padding:11px 12px 15px}.artist-info h3{font-size:1.12rem}.show-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.show-info{padding:13px 10px}.contact-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){html{scroll-padding-top:82px}.wrap{width:calc(100% - 28px)}.hero{padding:18px 0 20px}.hero-panel{grid-template-columns:1fr;border-radius:18px}.hero-copy{padding:26px 23px 0}.hero h1{font-size:clamp(2.45rem,9.5vw,3.6rem)}.hero-location{font-size:.78rem;margin-bottom:12px}.hero-copy>p{margin:15px 0 19px}.hero-buttons{gap:8px}.hero-buttons .btn{flex:1 1 150px;font-size:.88rem;min-height:46px;padding:12px 8px}.hero-art{min-height:0;padding:25px 20px}.hero-art img{width:min(57%,245px)}.hero-art:before{width:220px;height:220px}.hero-art:after{width:250px;height:250px}.star.s1,.star.s3{left:16%}.star.s2,.star.s4{right:16%}.summary{grid-template-columns:1fr;margin-top:11px}.summary>div{display:flex;align-items:center;gap:12px;padding:12px 15px}.summary strong{font-size:1.6rem;margin:0;min-width:120px}.summary>div+div{border-left:0;border-top:1px solid var(--line)}.summary span{max-width:none}.section-head{display:block;margin-bottom:20px}.section-head p{margin-top:10px}.section{padding:42px 0}.about{grid-template-columns:1fr;gap:14px;margin-bottom:20px}.about-copy{font-size:.98rem}.features{gap:9px}.feature{padding:17px 12px}.feature h3{font-size:1rem}.feature p{font-size:.85rem}.feature-icon{width:37px;height:37px;margin-bottom:12px}.docs{display:block;padding:18px;margin-top:13px}.docs h3{margin-bottom:9px}.artist-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.artist-photo{aspect-ratio:1}.artist-info h3{font-size:1.04rem;overflow-wrap:anywhere}.artist-info p{font-size:.79rem}.filters{gap:7px}.filter{padding:9px 12px;font-size:.81rem}.show-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.show-info h3{font-size:1.07rem;min-height:0}.show-actions .btn{font-size:.84rem}.steps{grid-template-columns:1fr;gap:10px}.step{padding:19px 18px}.step:before{width:35px;height:35px;float:left;margin:0 13px 0 0}.step h3{font-size:1.21rem;margin-top:5px}.step p{margin-top:12px;clear:both}.contacts{padding:38px 0}.contact-grid{grid-template-columns:1fr;gap:12px}.contact-block{padding:19px}.modal-layout{display:flex;flex-direction:column;padding:17px;gap:12px}.modal-poster{max-width:340px;align-self:center;max-height:65vh}.modal-copy{padding:3px 0}.modal-copy h2{font-size:1.75rem;padding-right:0}.modal-copy .btn{width:100%}.modal-close{margin:7px 7px -47px 0}.footer-inner{display:block}footer a{display:block;margin-top:6px}}
+@media(max-width:350px){.brand img{width:46px;height:46px}.brand-text strong{font-size:.98rem}.brand-text small{font-size:.65rem}.menu-toggle{padding:7px 9px;font-size:.8rem}.show-grid{grid-template-columns:1fr}.features{grid-template-columns:1fr}.summary strong{min-width:98px;font-size:1.35rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+</style>
+<noscript><style>.show-description{display:block;font-size:.9rem;line-height:1.6;color:#415548}.details-button,.poster-open,.filter-status,.filters,.menu-toggle{display:none}.poster-open{display:block;pointer-events:none}.header-inner nav{display:flex;flex-wrap:wrap}.site-header{position:relative}.show-actions{grid-template-columns:1fr}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Волшебный сундучок — на главную">
+      <img src="./logo.png" data-local-src="./logo.png" alt="Логотип театра «Волшебный сундучок»" width="1254" height="1254">
+      <span class="brand-text"><strong>Волшебный сундучок</strong><small>Выездной театр кукол (Уфа и РБ)</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Меню ☰</button>
+    <nav id="nav" aria-label="Основная навигация">
+      <a href="#advantages">О театре</a>
+      <a href="#artists">Артисты</a>
+      <a href="#repertoire">Репертуар</a>
+      <a href="#how">Как заказать</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="btn btn-primary" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer">Заказать спектакль</a>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+ <div class="wrap">
+  <div class="hero-panel">
+   <div class="hero-copy">
+    <div class="hero-location">Уфа и Республика Башкортостан</div>
+    <h1 id="hero-title">Сказка приезжает <em>к детям!</em></h1>
+    <p>«Волшебный сундучок» — выездной театр кукол. Привозим добрые, музыкальные и интерактивные спектакли в детские сады и школы.</p>
+    <div class="hero-buttons">
+     <a class="btn btn-primary" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer">Заказать спектакль</a>
+     <a class="btn btn-cream" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer">Группа ВКонтакте ↗</a>
+    </div>
+   </div>
+   <div class="hero-art" aria-hidden="true">
+     <span class="star s1">✦</span><span class="star s2">✧</span><span class="star s3">✧</span><span class="star s4">✦</span>
+     <img src="./logo.png" data-local-src="./logo.png" alt="" width="1254" height="1254">
+   </div>
+  </div>
+  <div class="summary" aria-label="Преимущества театра">
+    <div><strong>16</strong><span>спектаклей в репертуаре</span></div>
+    <div><strong>15–20 мин</strong><span>на установку ширмы и аппаратуры</span></div>
+    <div><strong>Договор</strong><span>официальная работа и чеки</span></div>
+  </div>
+ </div>
+</section>
+<section class="section" id="advantages" aria-labelledby="advantages-title">
+ <div class="wrap">
+  <div class="section-head"><div><span class="ornament" aria-hidden="true"></span><h2 id="advantages-title">Преимущества</h2></div></div>
+  <div class="about">
+   <p class="about-copy">Театр кукол «Волшебный сундучок» работает с <strong>мая 2016 года</strong>. Мы сами создаём кукол, ставим добрые и поучительные спектакли, выезжаем в детские сады и школы Уфы и Республики Башкортостан.</p>
+   <div class="author"><strong>Файзуллина Елена Геннадиевна</strong>Руководитель, режиссёр и автор сценариев спектаклей театра.</div>
+  </div>
+  <div class="features">
+   <article class="feature"><span class="feature-icon" aria-hidden="true">▣</span><h3>Своя ширма и аппаратура</h3><p>Привозим всё необходимое для показа. Установка занимает 15–20 минут.</p></article>
+   <article class="feature"><span class="feature-icon" aria-hidden="true">◷</span><h3>Удобное время</h3><p>Точно вписываемся в режим дня детского сада.</p><div class="times" aria-label="Время спектаклей"><span>9:15</span><span>11:00</span><span>15:15</span></div></article>
+   <article class="feature"><span class="feature-icon" aria-hidden="true">✦</span><h3>Авторские сюжеты</h3><p>Добрые поучительные сказки, музыка и общение героев с ребятами.</p></article>
+   <article class="feature"><span class="feature-icon" aria-hidden="true">✓</span><h3>Официальная работа</h3><p>Полный пакет документов ИП, договор и чеки.</p></article>
+  </div>
+  <div class="docs"><h3>Документы и безопасность</h3><p>Театр работает официально и предоставляет необходимый пакет документов для сотрудничества с дошкольными и образовательными учреждениями. Работа осуществляется на основании договора. Все актрисы имеют личные медицинские книжки и справки об отсутствии судимости. Документы предоставляются по запросу.</p></div>
+ </div>
+</section>
+<section class="section team" id="artists" aria-labelledby="artists-title">
+ <div class="wrap">
+  <div class="section-head"><div><span class="ornament" aria-hidden="true"></span><h2 id="artists-title">Наши артисты</h2></div></div>
+  <div class="artist-grid">
+   <article class="artist-card"><div class="artist-photo"><img src="./actor1.jpg.webp" data-local-src="./actor1.jpg.webp" alt="Файзуллина Елена" width="1254" height="1254" loading="lazy" decoding="async"></div><div class="artist-info"><h3>Файзуллина Елена</h3><p>Руководитель, режиссёр, актриса театра</p></div></article>
+   <article class="artist-card"><div class="artist-photo"><img src="./actor3.jpg.webp" data-local-src="./actor3.jpg.webp" alt="Филиппова Алёна" width="1254" height="1254" loading="lazy" decoding="async"></div><div class="artist-info"><h3>Филиппова Алёна</h3><p>Зав. труппы, ведущая актриса театра</p></div></article>
+   <article class="artist-card"><div class="artist-photo"><img src="./actor4.jpg.webp" data-local-src="./actor4.jpg.webp" alt="Лысцова Наталья" width="1254" height="1254" loading="lazy" decoding="async"></div><div class="artist-info"><h3>Лысцова Наталья</h3><p>Ведущая актриса театра</p></div></article>
+   <article class="artist-card"><div class="artist-photo"><img src="./actor6.jpg.webp" data-local-src="./actor6.jpg.webp" alt="Абакачева Зарема" width="1254" height="1254" loading="lazy" decoding="async"></div><div class="artist-info"><h3>Абакачева Зарема</h3><p>Ведущая актриса театра</p></div></article>
+   <article class="artist-card"><div class="artist-photo"><img src="./actor2.jpg.webp" data-local-src="./actor2.jpg.webp" alt="Кузнецова Александра" width="1199" height="1312" loading="lazy" decoding="async"></div><div class="artist-info"><h3>Кузнецова Александра</h3><p>Ведущая актриса театра</p></div></article>
+   <article class="artist-card"><div class="artist-photo"><img src="./actor5.jpg.webp" data-local-src="./actor5.jpg.webp" alt="Баландина Александрина" width="1254" height="1254" loading="lazy" decoding="async"></div><div class="artist-info"><h3>Баландина Александрина</h3><p>Ведущая актриса театра</p></div></article>
+  </div>
+ </div>
+</section>
+<section class="section repertoire" id="repertoire" aria-labelledby="repertoire-title">
+ <div class="wrap">
+  <div class="section-head"><div><span class="ornament" aria-hidden="true"></span><h2 id="repertoire-title">Репертуар</h2></div><p>Выберите спектакль и откройте «Подробнее», чтобы прочитать описание и рассмотреть афишу.</p></div>
+  <div class="filters" role="group" aria-label="Фильтр спектаклей">
+   <button class="filter" type="button" data-filter="all" aria-pressed="true">Все (16)</button>
+   <button class="filter" type="button" data-filter="Сказки и приключения" aria-pressed="false">Сказки и приключения</button>
+   <button class="filter" type="button" data-filter="Поучительные и ОБЖ" aria-pressed="false">Поучительные и ОБЖ</button>
+   <button class="filter" type="button" data-filter="К праздникам и сезонные" aria-pressed="false">К праздникам и сезонные</button>
+  </div>
+  <p class="filter-status" id="filter-status" aria-live="polite">Показано: 16 из 16</p>
+  <div class="show-grid" id="show-grid">
+   <article class="show-card" data-themes="Сказки и приключения|Поучительные и ОБЖ" id="show-1"><button type="button" class="poster-open" aria-label="Подробнее: О рыбаке и чудесах"><img src="./show1.jpg.webp" data-local-src="./show1.jpg.webp" alt="Афиша спектакля «О рыбаке и чудесах»" width="1024" height="1536" loading="lazy" decoding="async"></button><div class="show-info"><h3>О рыбаке и чудесах</h3><p class="show-description">Добрая авторская сказка по мотивам произведения А. С. Пушкина «Сказка о рыбаке и рыбке». Только здесь старик вытаскивает из моря не золотую рыбку, а невиданного зверя и даёт ему имя, после чего тот начинает исполнять желания. Весёлый интерактивный спектакль напоминает детям, что чудеса — это здорово, но всё же гораздо важнее и надёжнее уметь трудиться и всё делать своими руками!</p><div class="show-actions"><button class="btn btn-light details-button" type="button" aria-label="Подробнее: О рыбаке и чудесах">Подробнее</button><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer" aria-label="Заказать: О рыбаке и чудесах">Заказать</a></div></div></article>
+   <article class="show-card" data-themes="Поучительные и ОБЖ|Сказки и приключения" id="show-2"><button type="button" class="poster-open" aria-label="Подробнее: Приключения Ягуси"><img src="./show2.jpg.JPG" data-local-src="./show2.jpg.JPG" alt="Афиша спектакля «Приключения Ягуси»" width="923" height="1280" loading="lazy" decoding="async"></button><div class="show-info"><h3>Приключения Ягуси</h3><p class="show-description">Добрая и поучительная сказка о маленьких лесных жителях — озорной Ягусе, Змее Горыныче, Кикиморе Болотной и Кощее Бессмертном. Вместе с героями ребята в игровой форме учат и закрепляют номера экстренных служб (пожарной охраны, скорой помощи и полиции), разбираются, как правильно действовать, если кто-то потерялся, а также узнают, почему важно делиться, не жадничать и дорожить настоящей дружбой.</p><div class="show-actions"><button class="btn btn-light details-button" type="button" aria-label="Подробнее: Приключения Ягуси">Подробнее</button><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer" aria-label="Заказать: Приключения Ягуси">Заказать</a></div></div></article>
+   <article class="show-card" data-themes="Сказки и приключения" id="show-3"><button type="button" class="poster-open" aria-label="Подробнее: Волшебный цветок"><img src="./show3.jpg.JPG" data-local-src="./show3.jpg.JPG" alt="Афиша спектакля «Волшебный цветок»" width="904" height="1280" loading="lazy" decoding="async"></button><div class="show-info"><h3>Волшебный цветок</h3><p class="show-description">Очень музыкальная и красивая авторская сказка, написанная по мотивам легенд Башкортостана. Это трогательная история о смелой девочке, которая не побоялась трудностей и отправилась далеко в лес за мёдом для больного папы. Откуда у неё появился волшебный цветок и в чём его чудесная сила — ребята узнают, посмотрев наш спектакль!</p><div class="show-actions"><button class="btn btn-light details-button" type="button" aria-label="Подробнее: Волшебный цветок">Подробнее</button><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer" aria-label="Заказать: Волшебный цветок">Заказать</a></div></div></article>
+   <article class="show-card" data-themes="Поучительные и ОБЖ|Сказки и приключения" id="show-4"><button type="button" class="poster-open" aria-label="Подробнее: Сюрприз для Федорушки"><img src="./show4.jpg.JPG" data-local-src="./show4.jpg.JPG" alt="Афиша спектакля «Сюрприз для Федорушки»" width="961" height="1280" loading="lazy" decoding="async"></button><div class="show-info"><h3>Сюрприз для Федорушки</h3><p class="show-description">Весёлый интерактивный спектакль по мотивам сказки Корнея Ивановича Чуковского «Федорино горе». Только здесь главная героиня — обычная маленькая девочка Федорушка, которая в начале истории совсем ничего не хочет делать и дружит с Ленью. Но вместе с ребятами из зала лесные жители Мишка и Зайка помогают Федорушке исправиться, прогоняют Лень из леса, и девочка понимает, как важно трудиться, помогать друг другу и дорожить крепкой дружбой.</p><div class="show-actions"><button class="btn btn-light details-button" type="button" aria-label="Подробнее: Сюрприз для Федорушки">Подробнее</button><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer" aria-label="Заказать: Сюрприз для Федорушки">Заказать</a></div></div></article>
+   <article class="show-card" data-themes="Сказки и приключения|Поучительные и ОБЖ" id="show-5"><button type="button" class="poster-open" aria-label="Подробнее: По щучьему велению"><img src="./show5.jpg.JPG" data-local-src="./show5.jpg.JPG" alt="Афиша спектакля «По щучьему велению»" width="924" height="1280" loading="lazy" decoding="async"></button><div class="show-info"><h3>По щучьему велению</h3><p class="show-description">Озорная музыкальная сказка о Емеле и волшебной Щуке, которая открыла ему заветные слова для исполнения любых желаний. Емеля и так был ленивым, а с волшебством и вовсе хотел только лежать на печи да пироги есть. Но в финале нашей доброй истории герой понимает, что никакое чудо не заменит собственного труда и гораздо лучше делать всё самому!</p><div class="show-actions"><button class="btn btn-light details-button" type="button" aria-label="Подробнее: По щучьему велению">Подробнее</button><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer" aria-label="Заказать: По щучьему велению">Заказать</a></div></div></article>
+   <article class="show-card" data-themes="Поучительные и ОБЖ|К праздникам и сезонные" id="show-6"><button type="button" class="poster-open" aria-label="Подробнее: Как Айдар батыром стал"><img src="./show6.jpg.webp" data-local-src="./show6.jpg.webp" alt="Афиша спектакля «Как Айдар батыром стал»" width="1122" height="1402" loading="lazy" decoding="async"></button><div class="show-info"><h3>Как Айдар батыром стал</h3><p class="show-description">Трогательный авторский спектакль, написанный по настоящим воспоминаниям ветерана о его военном детстве в башкирском ауле. Эта искренняя история рассказывает ребятам о том, как в годы Великой Отечественной войны жили в тылу обычные сельские мальчишки и девчонки, как они трудились наравне со взрослыми, поддерживали друг друга и помогали фронту.</p><div class="show-actions"><button class="btn btn-light details-button" type="button" aria-label="Подробнее: Как Айдар батыром стал">Подробнее</button><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer" aria-label="Заказать: Как Айдар батыром стал">Заказать</a></div></div></article>
+   <article class="show-card" data-themes="Сказки и приключения|Поучительные и ОБЖ" id="show-7"><button type="button" class="poster-open" aria-label="Подробнее: Как солдат кашу варил"><img src="./show7.jpg.JPG" data-local-src="./show7.jpg.JPG" alt="Афиша спектакля «Как солдат кашу варил»" width="853" height="1280" loading="lazy" decoding="async"></button><div class="show-info"><h3>Как солдат кашу варил</h3><p class="show-description">Весёлый и поучительный авторский спектакль по мотивам народной сказки «Каша из топора». Только в нашей истории живут ещё два очаровательных героя — кот Котофей да собачка Жучка, с которыми никак не могла ужиться ворчливая старуха. Зверята уже собрались убежать от хозяйки, но тут на пороге появился смекалистый солдат! Как солдат со старухой варили кашу из топора и как он потом помирил кота Котофея, собачку Жучку и старуху — ребята узнают, посмотрев наш спектакль. А ещё эта добрая сказка напоминает всем, что смекалка да хорошее настроение всегда выручают.</p><div class="show-actions"><button class="btn btn-light details-button" type="button" aria-label="Подробнее: Как солдат кашу варил">Подробнее</button><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer" aria-label="Заказать: Как солдат кашу варил">Заказать</a></div></div></article>
+   <article class="show-card" data-themes="Сказки и приключения" id="show-8"><button type="button" class="poster-open" aria-label="Подробнее: Дюймовочка"><img src="./show8.jpg.JPG" data-local-src="./show8.jpg.JPG" alt="Афиша спектакля «Дюймовочка»" width="853" height="1280" loading="lazy" decoding="async"></button><div class="show-info"><h3>Дюймовочка</h3><p class="show-description">Музыкальная и добрая кукольная сказка по мотивам знаменитого произведения Ганса Христиана Андерсена. Эта светлая история об удивительных приключениях крошечной девочки учит ребят тому, что открытое сердце, доброта и взаимопомощь всегда помогают преодолеть любые испытания и победят любую неурядицу.</p><div class="show-actions"><button class="btn btn-light details-button" type="button" aria-label="Подробнее: Дюймовочка">Подробнее</button><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer" aria-label="Заказать: Дюймовочка">Заказать</a></div></div></article>
+   <article class="show-card" data-themes="Сказки и приключения|К праздникам и сезонные" id="show-9"><button type="button" class="poster-open" aria-label="Подробнее: Приключения профессора Звёздочки"><img src="./show9.jpg.JPG" data-local-src="./show9.jpg.JPG" alt="Афиша спектакля «Приключения профессора Звёздочки»" width="853" height="1280" loading="lazy" decoding="async"></button><div class="show-info"><h3>Приключения профессора Звёздочки</h3><p class="show-description">Увлекательная космическая история о том, как космолёт профессора Звёздочки терпит аварию и совершает вынужденную посадку на Землю, где профессор знакомится с ребятами. В это же время на Землю прилетают два космических пирата! Какой удивительный помощник появляется у профессора Звёздочки и как вместе с ребятами они помогают космическим пиратам исправиться и стать настоящими «помогаторами» — рассказывает наш весёлый интерактивный спектакль. Спектакль отлично подходит к 12 апреля — Дню космонавтики!</p><div class="show-actions"><button class="btn btn-light details-button" type="button" aria-label="Подробнее: Приключения профессора Звёздочки">Подробнее</button><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer" aria-label="Заказать: Приключения профессора Звёздочки">Заказать</a></div></div></article>
+   <article class="show-card" data-themes="Сказки и приключения|К праздникам и сезонные" id="show-10"><button type="button" class="poster-open" aria-label="Подробнее: Путаница в космосе"><img src="./show10.jpg.webp" data-local-src="./show10.jpg.webp" alt="Афиша спектакля «Путаница в космосе»" width="1024" height="1536" loading="lazy" decoding="async"></button><div class="show-info"><h3>Путаница в космосе</h3><p class="show-description">Яркий и познавательный интерактивный спектакль, который отлично подходит к 12 апреля — Дню космонавтики, а также с огромным интересом смотрится ребятами в любое время года. Эта космическая история рассказывает о злом метеорите Вредоните, который решил перепутать все планеты, мечтает, чтобы большая чёрная дыра их поглотила, а он один сиял на небосводе. Но коварный замысел проваливается, все созвездия возвращаются на свои места, и всё заканчивается хорошо, ведь ребята и кое-кто ещё учат метеорита не быть злым и вредным. А кто же этот загадочный помощник — вы узнаете, когда посмотрите наш спектакль!</p><div class="show-actions"><button class="btn btn-light details-button" type="button" aria-label="Подробнее: Путаница в космосе">Подробнее</button><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer" aria-label="Заказать: Путаница в космосе">Заказать</a></div></div></article>
+   <article class="show-card" data-themes="Сказки и приключения" id="show-11"><button type="button" class="poster-open" aria-label="Подробнее: Вязаная сказка, или Приключения Колобка"><img src="./show11.jpg.JPG" data-local-src="./show11.jpg.JPG" alt="Афиша спектакля «Вязаная сказка, или Приключения Колобка»" width="853" height="1280" loading="lazy" decoding="async"></button><div class="show-info"><h3>Вязаная сказка, или Приключения Колобка</h3><p class="show-description">Уникальный тёплый и уютный спектакль, названный так потому, что все куклы в нём связаны вручную актрисой нашего театра Александрой Кузнецовой (актрисой Театра юного зрителя города Уфы). В этой доброй истории объединены сразу две любимые русские сказки — «Курочка Ряба» и «Колобок». Только в нашей постановке Лиса вовсе не съедает Колобка, и он благополучно возвращается домой к дедушке и бабушке. А как же это случилось? Хотите узнать — тогда приглашайте наш театр к вам в детский сад!</p><div class="show-actions"><button class="btn btn-light details-button" type="button" aria-label="Подробнее: Вязаная сказка, или Приключения Колобка">Подробнее</button><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer" aria-label="Заказать: Вязаная сказка, или Приключения Колобка">Заказать</a></div></div></article>
+   <article class="show-card" data-themes="Сказки и приключения|Поучительные и ОБЖ" id="show-12"><button type="button" class="poster-open" aria-label="Подробнее: Почему у слонёнка хобот длинный?"><img src="./show12.jpg.JPG" data-local-src="./show12.jpg.JPG" alt="Афиша спектакля «Почему у слонёнка хобот длинный?»" width="923" height="1280" loading="lazy" decoding="async"></button><div class="show-info"><h3>Почему у слонёнка хобот длинный?</h3><p class="show-description">Яркий и весёлый кукольный спектакль по мотивам сказки Редьярда Киплинга. Любопытный Слонёнок так надоел всем своими бесконечными расспросами, что от него все звери убегали и прятались. И вот однажды он оказался на обеде у самого Крокодила! А откуда у Слонёнка появился длинный хобот и почему не нужно приставать со своими вопросами ко всем подряд, а лучше хорошо учиться и больше читать книг — ребята узнают, посмотрев наш спектакль!</p><div class="show-actions"><button class="btn btn-light details-button" type="button" aria-label="Подробнее: Почему у слонёнка хобот длинный?">Подробнее</button><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer" aria-label="Заказать: Почему у слонёнка хобот длинный?">Заказать</a></div></div></article>
+   <article class="show-card" data-themes="Поучительные и ОБЖ" id="show-13"><button type="button" class="poster-open" aria-label="Подробнее: Школа вежливых наук"><img src="./show13.jpg.JPG" data-local-src="./show13.jpg.JPG" alt="Афиша спектакля «Школа вежливых наук»" width="863" height="1280" loading="lazy" decoding="async"></button><div class="show-info"><h3>Школа вежливых наук</h3><p class="show-description">Весёлый и поучительный спектакль о капризной и очень невежливой принцессе Изольде. Из-за её дурных манер из дворца разбежались все слуги, и рядом остался только добрый маленький садовник, который не мог бросить без присмотра любимые цветы. Он стал делать во дворце всё сам: готовить обеды и ужины, поить принцессу какао и убираться. Но капризная Изольда устроила во дворце пожар — садовник спас её, а она даже не сказала «спасибо» и в придачу рассорилась со своим говорящим зеркалом. Тогда за дело взялось Дворцовое Эхо и открыло прямо во дворце настоящую Школу вежливых наук! В финале спектакля принцесса Изольда исправляется и становится самой вежливой принцессой в мире.</p><div class="show-actions"><button class="btn btn-light details-button" type="button" aria-label="Подробнее: Школа вежливых наук">Подробнее</button><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer" aria-label="Заказать: Школа вежливых наук">Заказать</a></div></div></article>
+   <article class="show-card" data-themes="Сказки и приключения|Поучительные и ОБЖ" id="show-14"><button type="button" class="poster-open" aria-label="Подробнее: Как Коза-Дереза боялась"><img src="./show14.jpg.webp" data-local-src="./show14.jpg.webp" alt="Афиша спектакля «Как Коза-Дереза боялась»" width="1024" height="1536" loading="lazy" decoding="async"></button><div class="show-info"><h3>Как Коза-Дереза боялась</h3><p class="show-description">Добрая, весёлая и музыкальная сказка о пугливой Козе-Дерезе. Она была большой трусихой и всего-всего боялась — даже петь и танцевать не умела, потому что боялась этому учиться. Но во время сказки у неё появляются настоящие друзья — весёлые курочки и другие герои, которые поддерживают Козу и учат её всему. А в финале хозяйка Глафира Модельеровна шьёт ей прекрасный костюм, и наша Коза-Дереза смело выходит на сцену!</p><div class="show-actions"><button class="btn btn-light details-button" type="button" aria-label="Подробнее: Как Коза-Дереза боялась">Подробнее</button><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer" aria-label="Заказать: Как Коза-Дереза боялась">Заказать</a></div></div></article>
+   <article class="show-card" data-themes="К праздникам и сезонные" id="show-15"><button type="button" class="poster-open" aria-label="Подробнее: Прощание с ёлочкой"><img src="./show15.jpg.webp" data-local-src="./show15.jpg.webp" alt="Афиша спектакля «Прощание с ёлочкой»" width="1024" height="1536" loading="lazy" decoding="async"></button><div class="show-info"><h3>Прощание с ёлочкой</h3><p class="show-description">Тёплая, весёлая интерактивная игровая программа, которая помогает ребятам мягко и радостно попрощаться с новогодними праздниками. После каникул дети возвращаются в детский сад и замечают, что праздничные украшения уже убраны, а нарядной ёлки больше нет. Чтобы поднять ребятам настроение, мы придумали этот добрый спектакль: вместе со сказочными героями дети снова видят красавицу-ёлочку, зажигают на ней волшебные огоньки и весело играют. В финале огоньки бережно гаснут, ребята провожают ёлочку обратно в лес и с улыбкой начинают ждать следующего Нового года!</p><div class="show-actions"><button class="btn btn-light details-button" type="button" aria-label="Подробнее: Прощание с ёлочкой">Подробнее</button><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer" aria-label="Заказать: Прощание с ёлочкой">Заказать</a></div></div></article>
+   <article class="show-card" data-themes="К праздникам и сезонные" id="show-16"><button type="button" class="poster-open" aria-label="Подробнее: Весенние хлопоты"><img src="./show16.jpg.webp" data-local-src="./show16.jpg.webp" alt="Афиша спектакля «Весенние хлопоты»" width="1024" height="1536" loading="lazy" decoding="async"></button><div class="show-info"><h3>Весенние хлопоты</h3><p class="show-description">Яркий и весёлый интерактивный спектакль, в котором мы знакомим ребят с добрыми традициями нашего края, встречей весны и праздником Масленицы. Вместе со сказочными героями дети узнают, почему на Масленицу пекут румяные блины, весело будят Мишку от зимнего сна, отгадывают задорные загадки вместе с Сорокой-Белобокой и дружно встречают тёплое весеннее солнышко!</p><div class="show-actions"><button class="btn btn-light details-button" type="button" aria-label="Подробнее: Весенние хлопоты">Подробнее</button><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer" aria-label="Заказать: Весенние хлопоты">Заказать</a></div></div></article>
+  </div>
+ </div>
+</section>
+<section class="section steps-section" id="how" aria-labelledby="how-title">
+ <div class="wrap">
+  <div class="section-head"><div><span class="ornament" aria-hidden="true"></span><h2 id="how-title">Как проходит выездной спектакль</h2></div></div>
+  <div class="steps">
+   <article class="step"><h3>Выбираем спектакль</h3><p>Выбираете сказку из репертуара и связываетесь с нами по телефону или во ВКонтакте.</p></article>
+   <article class="step"><h3>Согласовываем выезд</h3><p>Договариваемся о дате, времени и месте проведения, оформляем договор.</p></article>
+   <article class="step"><h3>Встречаем сказку!</h3><p>Приезжаем с ширмой и аппаратурой, устанавливаем всё за 15–20 минут и показываем спектакль.</p></article>
+  </div>
+ </div>
+</section>
+<section class="contacts" id="contacts" aria-labelledby="contacts-title">
+ <div class="wrap">
+  <div class="section-head"><div><span class="ornament" aria-hidden="true"></span><h2 id="contacts-title">Контакты</h2></div><p>География выездов: Уфа и Республика Башкортостан.</p></div>
+  <div class="contact-grid">
+   <article class="contact-block">
+    <div class="contact-label">Руководитель театра</div><h3>Елена Геннадиевна Файзуллина</h3>
+    <a class="contact-link" href="tel:+79093493526">+7 (909) 349-35-26</a>
+    <div class="contact-actions"><a class="btn btn-primary" href="tel:+79093493526">Позвонить</a><a class="btn btn-cream" href="mailto:alena19.faiz@gmail.com">Написать на почту</a></div>
+    <p style="margin-bottom:0"><a href="mailto:alena19.faiz@gmail.com">alena19.faiz@gmail.com</a></p>
+   </article>
+   <article class="contact-block">
+    <div class="contact-label">Сообщество театра</div><h3>«Волшебный сундучок» ВКонтакте</h3><p>Свяжитесь с театром, чтобы заказать спектакль, задать вопросы или оставить отзыв.</p>
+    <a class="btn btn-primary" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer">Перейти в группу ВКонтакте ↗</a>
+   </article>
+   <article class="contact-block">
+    <div class="contact-label">Заведующая труппой</div><h3>Алёна Филиппова</h3>
+    <a class="btn btn-primary" href="https://max.ru/u/f9LHodD0cOKtpJ_pg9lTkHhQumlDYxzQK5hwDVtl2cgZTwt4ztHzso0NXi4" target="_blank" rel="noopener noreferrer">Написать в МАКС ↗</a>
+   </article>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><span>ИП Файзуллина Е.Г. · Уфа и Республика Башкортостан</span><span>© Файзуллина Елена Геннадиевна, 2026. Все права на авторские сценарии защищены.</span><a href="#top">Наверх ↑</a></div></footer>
+<dialog id="show-modal" aria-labelledby="modal-title">
+ <button class="modal-close" type="button" aria-label="Закрыть окно">×</button>
+ <div class="modal-layout">
+  <img class="modal-poster" id="modal-poster" alt="">
+  <div class="modal-copy"><h2 id="modal-title"></h2><p id="modal-description"></p><a class="btn btn-dark" href="https://vk.ru/club240624867" target="_blank" rel="noopener noreferrer">Заказать спектакль ВКонтакте</a></div>
+ </div>
+</dialog>
+<script>
+(function(){
+"use strict";
+const nav=document.getElementById("nav"), menu=document.querySelector(".menu-toggle");
+menu.addEventListener("click",()=>{const opened=menu.getAttribute("aria-expanded")==="true";menu.setAttribute("aria-expanded",String(!opened));nav.classList.toggle("open",!opened);});
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{menu.setAttribute("aria-expanded","false");nav.classList.remove("open");}));
+const cards=Array.from(document.querySelectorAll(".show-card")), filters=Array.from(document.querySelectorAll(".filter"));
+filters.forEach(button=>button.addEventListener("click",()=>{
+ const filter=button.dataset.filter; let count=0;
+ filters.forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
+ cards.forEach(card=>{const show=filter==="all"||card.dataset.themes.split("|").includes(filter);card.hidden=!show;if(show)count++;});
+ document.getElementById("filter-status").textContent="Показано: "+count+" из "+cards.length;
+}));
+const dialog=document.getElementById("show-modal"), modalPoster=document.getElementById("modal-poster"), modalTitle=document.getElementById("modal-title"), modalDescription=document.getElementById("modal-description");
+let lastFocus=null;
+function openShow(card,trigger){
+ lastFocus=trigger;
+ const image=card.querySelector("img");
+ modalPoster.src=image.currentSrc||image.src; modalPoster.alt=image.alt;
+ modalTitle.textContent=card.querySelector("h3").textContent;
+ modalDescription.textContent=card.querySelector(".show-description").textContent;
+ if(typeof dialog.showModal==="function"){dialog.showModal();}else{dialog.setAttribute("open","");}
+ dialog.querySelector(".modal-close").focus();
+}
+function closeShow(){if(typeof dialog.close==="function"){dialog.close();}else{dialog.removeAttribute("open");lastFocus?.focus();}}
+cards.forEach(card=>card.querySelectorAll(".details-button,.poster-open").forEach(b=>b.addEventListener("click",()=>openShow(card,b))));
+dialog.querySelector(".modal-close").addEventListener("click",closeShow);
+dialog.addEventListener("close",()=>{if(lastFocus)lastFocus.focus();});
+dialog.addEventListener("click",event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)closeShow();}});
+})();
+</script>
+</body>
+</html>
